@@ -1,0 +1,2 @@
+import{h as n,Fragment as o}from"preact";import{useState as r}from"preact/hooks";function t(t){var e=r(!1),l=e[1];function u(){l(function(n){return!n})}return n(o,null,e[0]&&n(i,{onClose:u}),n(c,{onClick:u}))}var c=function(o){return n("div",{class:"widget",onClick:o.onClick})},i=function(o){return n("div",{class:"chatbox",onClick:o.onClose})};export{t as default};
+//# sourceMappingURL=index.module.js.map
